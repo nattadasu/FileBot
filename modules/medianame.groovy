@@ -13,6 +13,7 @@
         [mid: 334779, title: "Click Me All Over", src: tmdb_tv],
         [mid: 335788, title: "Welsh & Shedar", src: tmdb_tv],
         [mid: 337299, title: "Yuruyuru Zukan", src: tmdb_tv],
+        [mid: 337456, title: "Yuusanchi! from Yuuhachi", src: tmdb_tv],
         // The TVDB
         [mid: 479331, title: "Yuruyuru Zukan", src: "TheTVDB"],
     ]
